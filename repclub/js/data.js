@@ -21,8 +21,8 @@ const CATALOG = {
         thumb: "img/adidas.jpg",
         models: [
           {
-            name: "Camiseta Superstar",
-            thumb: "img/adidas.jpg",
+            name: "Adidas CNY Jacket 2026",
+            thumb: "img\\adicnymain.png",
             variants: [
               { color: "Negro",  price: 28000, img: "img/adidas-negro.jpg",  sizes: ["S","M","L","XL"] },
               { color: "Blanco", price: 28000, img: "img/adidas-blanco.jpg", sizes: ["S","M","L","XL"] }
