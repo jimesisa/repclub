@@ -18,14 +18,19 @@ const CATALOG = {
       {
         name: "Adidas",
         desc: "Sportswear clásico con identidad urbana.",
-        thumb: "img/adidas.jpg",
+        thumb: "img/adidas-logo.jpg",
         models: [
           {
             name: "Adidas CNY Jacket 2026",
             thumb: "img\\adicnymain.png",
             variants: [
-              { color: "Negro",  price: 28000, img: "img/adidas-negro.jpg",  sizes: ["S","M","L","XL"] },
-              { color: "Blanco", price: 28000, img: "img/adidas-blanco.jpg", sizes: ["S","M","L","XL"] }
+              { color: "Amarillo", price: 38000, img: "img/Adidas-cny/adidas-cny-amarillo.jpg",  sizes: ["XS","S","M","L","XL"] },
+              { color: "Blanco", price: 38000, img: "img/Adidas-cny/adidas-cny-blanco.jpg", sizes: ["XS","S","M","L","XL"] },
+              { color: "Celeste",  price: 38000, img: "img/Adidas-cny/adidas-cny-celeste.jpg",  sizes: ["XS","S","M","L","XL"] },
+              { color: "Verde", price: 38000, img: "img/Adidas-cny/adidas-cny-verde.jpg", sizes: ["XS","S","M","L","XL"] },
+              { color: "Azul", price: 38000, img: "img/Adidas-cny/adidas-cny-azul.jpg", sizes: ["XS","S","M","L","XL"] },
+              { color: "Gris", price: 38000, img: "img/Adidas-cny/adidas-cny-gris.jpg", sizes: ["XS","S","M","L","XL"] },
+              { color: "Rojo", price: 38000, img: "img/Adidas-cny/adidas-cny-rojo.jpg", sizes: ["S","M","L","XL"] },
             ]
           }
         ]
@@ -144,6 +149,7 @@ const CATALOG = {
       }
     ]
   },
+
 
   accesorios: {
     kicker: "03 / Accesorios",
