@@ -7,6 +7,8 @@
 
    Precios en colones (número, sin puntos ni ₡).
    Rutas de imagen relativas a la carpeta del proyecto.
+   Usá siempre "/" (nunca "\") en las rutas de imagen: en la web
+   una barra invertida no funciona y la foto no carga.
    ========================================================= */
 
 const CATALOG = {
@@ -22,7 +24,7 @@ const CATALOG = {
         models: [
           {
             name: "Adidas CNY Jacket 2026",
-            thumb: "img\\adicnymain.png",
+            thumb: "img/adicnymain.png",
             variants: [
               { color: "Amarillo", price: 38000, img: "img/Adidas-cny/adidas-cny-amarillo.jpg",  sizes: ["XS","S","M","L","XL"] },
               { color: "Blanco", price: 38000, img: "img/Adidas-cny/adidas-cny-blanco.jpg", sizes: ["XS","S","M","L","XL"] },
@@ -68,11 +70,11 @@ const CATALOG = {
       {
         name: "Acne Studios",
         desc: "Minimalismo escandinavo con actitud.",
-        thumb: "img/acne.jpg",
+        thumb: "img/acne-negro.jpg",
         models: [
           {
             name: "Suéter Face Patch",
-            thumb: "img/acne.jpg",
+            thumb: "img/acne-negro.jpg",
             variants: [
               { color: "Beige", price: 36000, img: "img/acne-beige.jpg", sizes: ["S","M","L"] },
               { color: "Negro", price: 36000, img: "img/acne-negro.jpg", sizes: ["S","M","L"] }
