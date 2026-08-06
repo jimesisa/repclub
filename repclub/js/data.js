@@ -146,7 +146,37 @@ const CATALOG = {
             ]
           }
         ]
-      }
+      },
+      {
+        name: "Adidas",
+        desc: "Siluetas icónicas para el día a día.",
+        thumb: "img/adidas-logo.jpg",
+        models: [
+          {
+            name: "Air Force 1",
+            thumb: "img/adidas-logo.jpg",
+            variants: [
+              { color: "Blanco", price: 42000, img: "img/adidas-blanco.jpg", sizes: ["38","39","40","41","42"] },
+              { color: "Negro",  price: 42000, img: "img/adidas-negro.jpg",  sizes: ["38","39","40","41","42"] }
+            ]
+          }
+        ]
+      },
+      {
+        name: "Birkenstock",
+        desc: "Comodidad en cada pisada.",
+        thumb: "img/birkenstock-logo.jpg",
+        models: [
+          {
+            name: "Boston",
+            thumb: "img/birkenstock-logo.jpg",
+            variants: [
+              { color: "Crema", price: 45000, img: "img/birkenstock-crema.jpg", sizes: ["38","39","40","41","42"] },
+              { color: "Verde", price: 45000, img: "img/birkenstock-verde.jpg", sizes: ["38","39","40","41","42"] }
+            ]
+          }
+        ]
+      },
     ]
   },
 
